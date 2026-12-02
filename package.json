@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/ayanawxo/-#readme",
   "dependencies": {
+    "@fontsource/playfair-display": "^5.3.0",
     "@remotion/cli": "^4.0.548",
     "hyperframes": "^0.10.7",
     "react": "^19.3.1",
