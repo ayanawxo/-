@@ -37,7 +37,7 @@ const CUTS: Cut[] = [
 const cutFrame = (c: Cut) => Math.round(c.t * FPS);
 const MATTE_LAST = 149; // matte PNGs exist for frames 0..149
 
-const fontCss = `
+export const fontCss = `
 @font-face{font-family:'PlayfairI';font-weight:700;font-style:italic;
   src:url(${staticFile('playfair-display-cyrillic-700-italic.woff2')}) format('woff2');
   unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}
@@ -53,14 +53,14 @@ const fontCss = `
 `;
 
 // ---- video layers -------------------------------------------------------------
-const Vid: React.FC<{freezeAt?: number}> = ({freezeAt}) => {
+export const Vid: React.FC<{freezeAt?: number}> = ({freezeAt}) => {
   const v = (
     <OffthreadVideo src={staticFile('proxy.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
   );
   return freezeAt === undefined ? v : <Freeze frame={freezeAt}>{v}</Freeze>;
 };
 
-const Cutout: React.FC<{frame: number}> = ({frame}) => {
+export const Cutout: React.FC<{frame: number}> = ({frame}) => {
   const f = Math.min(frame, MATTE_LAST);
   const url = staticFile(`matte/m_${String(f).padStart(4, '0')}.png`);
   return (
@@ -71,7 +71,7 @@ const Cutout: React.FC<{frame: number}> = ({frame}) => {
 };
 
 // ---- 3D title -----------------------------------------------------------------
-const Extruded: React.FC<{text: string; face: string; side: [string, string]; size: number; depth: number}> = ({text, face, side, size, depth}) => {
+export const Extruded: React.FC<{text: string; face: string; side: [string, string]; size: number; depth: number}> = ({text, face, side, size, depth}) => {
   const n = 26;
   const layers = Array.from({length: n + 1}, (_, idx) => ({i: n - idx, k: (n - idx) / n}));
   const mix = (a: number[], b: number[], k: number) => a.map((x, j) => Math.round(x + (b[j] - x) * k));
@@ -140,7 +140,7 @@ const Title: React.FC<{t: number}> = ({t}) => {
 type CapWord = {t: string; s: number; e: number; hl: boolean};
 type CapPage = {start: number; end: number; words: CapWord[]};
 
-const Subtitles: React.FC<{t: number}> = ({t}) => {
+export const Subtitles: React.FC<{t: number}> = ({t}) => {
   const page = (captions as CapPage[]).find((p) => t >= p.start - 0.02 && t <= p.end);
   if (!page) return null;
   const pageIn = interpolate(t, [page.start, page.start + 0.12], [0, 1], clamp);
@@ -193,7 +193,7 @@ const Subtitles: React.FC<{t: number}> = ({t}) => {
 };
 
 // ---- film look ------------------------------------------------------------------
-const Grain: React.FC<{frame: number}> = ({frame}) => (
+export const Grain: React.FC<{frame: number}> = ({frame}) => (
   <AbsoluteFill style={{mixBlendMode: 'overlay', opacity: 0.16, pointerEvents: 'none'}}>
     <svg width={W} height={H} viewBox="0 0 540 960" preserveAspectRatio="none">
       <filter id="g">
