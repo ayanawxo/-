@@ -11,7 +11,7 @@ const D0 = CUT - 0.7; // dissolve starts (B fades in while A is still playing)
 const D1 = CUT + 0.3; // dissolve done
 const sine = Easing.inOut(Easing.sin);
 
-const SoftTitle: React.FC<{t: number}> = ({t}) => {
+export const SoftTitle: React.FC<{t: number}> = ({t}) => {
   const start = 0.35;
   const end = 3.75;
   if (t < start || t > end) return null;
