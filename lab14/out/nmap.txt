@@ -1,0 +1,13 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-07 08:00 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000075s latency).
+
+PORT     STATE    SERVICE
+4998/tcp closed   maybe-veritas
+4999/tcp closed   hfcs-manager
+5000/tcp open     upnp
+5001/tcp closed   commplex-link
+5002/tcp closed   rfe
+7000/tcp filtered afs3-fileserver
+
+Nmap done: 1 IP address (1 host up) scanned in 1.22 seconds

@@ -1,0 +1,36 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on lo, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+07:59:46.540144 IP 127.0.0.1.59116 > 127.0.0.1.5000: Flags [S], seq 2303577385, win 65495, options [mss 65495,sackOK,TS val 412775440 ecr 0,nop,wscale 10], length 0
+07:59:46.540154 IP 127.0.0.1.5000 > 127.0.0.1.59116: Flags [R.], seq 0, ack 2303577386, win 0, length 0
+07:59:47.540403 IP 127.0.0.1.59126 > 127.0.0.1.5000: Flags [S], seq 488472534, win 65495, options [mss 65495,sackOK,TS val 1725756406 ecr 0,nop,wscale 10], length 0
+07:59:47.540419 IP 127.0.0.1.5000 > 127.0.0.1.59126: Flags [S.], seq 3402120775, ack 488472535, win 65483, options [mss 65495,sackOK,TS val 1943149450 ecr 1725756406,nop,wscale 10], length 0
+07:59:47.540435 IP 127.0.0.1.59126 > 127.0.0.1.5000: Flags [.], ack 1, win 64, options [nop,nop,TS val 1725756406 ecr 1943149450], length 0
+07:59:47.540490 IP 127.0.0.1.59126 > 127.0.0.1.5000: Flags [P.], seq 1:14, ack 1, win 64, options [nop,nop,TS val 1725756406 ecr 1943149450], length 13
+07:59:47.540496 IP 127.0.0.1.5000 > 127.0.0.1.59126: Flags [.], ack 14, win 64, options [nop,nop,TS val 1943149450 ecr 1725756406], length 0
+07:59:47.540526 IP 127.0.0.1.5000 > 127.0.0.1.59126: Flags [P.], seq 1:14, ack 14, win 64, options [nop,nop,TS val 1943149450 ecr 1725756406], length 13
+07:59:47.540543 IP 127.0.0.1.59126 > 127.0.0.1.5000: Flags [.], ack 14, win 64, options [nop,nop,TS val 1725756406 ecr 1943149450], length 0
+07:59:47.540563 IP 127.0.0.1.59126 > 127.0.0.1.5000: Flags [P.], seq 14:20, ack 14, win 64, options [nop,nop,TS val 1725756406 ecr 1943149450], length 6
+07:59:47.540585 IP 127.0.0.1.5000 > 127.0.0.1.59126: Flags [P.], seq 14:20, ack 20, win 64, options [nop,nop,TS val 1943149450 ecr 1725756406], length 6
+07:59:47.540610 IP 127.0.0.1.59126 > 127.0.0.1.5000: Flags [F.], seq 20, ack 20, win 64, options [nop,nop,TS val 1725756406 ecr 1943149450], length 0
+07:59:47.540635 IP 127.0.0.1.5000 > 127.0.0.1.59126: Flags [F.], seq 20, ack 21, win 64, options [nop,nop,TS val 1943149450 ecr 1725756406], length 0
+07:59:47.540646 IP 127.0.0.1.59126 > 127.0.0.1.5000: Flags [.], ack 21, win 64, options [nop,nop,TS val 1725756406 ecr 1943149450], length 0
+07:59:51.043801 IP 127.0.0.1.59128 > 127.0.0.1.5000: Flags [S], seq 1551056494, win 65495, options [mss 65495,sackOK,TS val 1264048364 ecr 0,nop,wscale 10], length 0
+07:59:51.043814 IP 127.0.0.1.5000 > 127.0.0.1.59128: Flags [S.], seq 3453948078, ack 1551056495, win 65483, options [mss 65495,sackOK,TS val 2090184482 ecr 1264048364,nop,wscale 10], length 0
+07:59:51.043824 IP 127.0.0.1.59128 > 127.0.0.1.5000: Flags [.], ack 1, win 64, options [nop,nop,TS val 1264048364 ecr 2090184482], length 0
+07:59:52.053697 IP 127.0.0.1.59144 > 127.0.0.1.5000: Flags [S], seq 1042858665, win 65495, options [mss 65495,sackOK,TS val 1276968867 ecr 0,nop,wscale 10], length 0
+07:59:52.053708 IP 127.0.0.1.5000 > 127.0.0.1.59144: Flags [S.], seq 302094153, ack 1042858666, win 65483, options [mss 65495,sackOK,TS val 2703891879 ecr 1276968867,nop,wscale 10], length 0
+07:59:52.053719 IP 127.0.0.1.59144 > 127.0.0.1.5000: Flags [.], ack 1, win 64, options [nop,nop,TS val 1276968867 ecr 2703891879], length 0
+07:59:52.053746 IP 127.0.0.1.59144 > 127.0.0.1.5000: Flags [P.], seq 1:8, ack 1, win 64, options [nop,nop,TS val 1276968867 ecr 2703891879], length 7
+07:59:52.053749 IP 127.0.0.1.5000 > 127.0.0.1.59144: Flags [.], ack 8, win 64, options [nop,nop,TS val 2703891879 ecr 1276968867], length 0
+07:59:54.044261 IP 127.0.0.1.59128 > 127.0.0.1.5000: Flags [F.], seq 1, ack 1, win 64, options [nop,nop,TS val 1264051365 ecr 2090184482], length 0
+07:59:54.044340 IP 127.0.0.1.5000 > 127.0.0.1.59128: Flags [F.], seq 1, ack 2, win 64, options [nop,nop,TS val 2090187483 ecr 1264051365], length 0
+07:59:54.044362 IP 127.0.0.1.59128 > 127.0.0.1.5000: Flags [.], ack 2, win 64, options [nop,nop,TS val 1264051365 ecr 2090187483], length 0
+07:59:54.044392 IP 127.0.0.1.5000 > 127.0.0.1.59144: Flags [P.], seq 1:8, ack 8, win 64, options [nop,nop,TS val 2703893870 ecr 1276968867], length 7
+07:59:54.044407 IP 127.0.0.1.59144 > 127.0.0.1.5000: Flags [.], ack 8, win 64, options [nop,nop,TS val 1276970858 ecr 2703893870], length 0
+07:59:54.044449 IP 127.0.0.1.59144 > 127.0.0.1.5000: Flags [F.], seq 8, ack 8, win 64, options [nop,nop,TS val 1276970858 ecr 2703893870], length 0
+07:59:54.044474 IP 127.0.0.1.5000 > 127.0.0.1.59144: Flags [F.], seq 8, ack 9, win 64, options [nop,nop,TS val 2703893870 ecr 1276970858], length 0
+07:59:54.044478 IP 127.0.0.1.59144 > 127.0.0.1.5000: Flags [.], ack 9, win 64, options [nop,nop,TS val 1276970858 ecr 2703893870], length 0
+
+30 packets captured
+60 packets received by filter
+0 packets dropped by kernel
