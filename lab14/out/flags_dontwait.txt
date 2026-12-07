@@ -1,0 +1,3 @@
+MSG_PEEK:    ABCD (4 байт)
+без флагов:  ABCD (4 байт)
+MSG_DONTWAIT:   (0 байт)

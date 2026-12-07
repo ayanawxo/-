@@ -1,0 +1,4 @@
+Connection to 127.0.0.1Connection to 127.0.0.1Connection to 127.0.0.1Connection to 127.0.0.1 7000 port [tcp/bbs] succeeded!
+ 7000 port [tcp/bbs] succeeded!
+ 7000 port [tcp/bbs] succeeded!
+ 7000 port [tcp/bbs] succeeded!

@@ -1,0 +1,11 @@
+socket(AF_INET, SOCK_STREAM, IPPROTO_IP) = 3
+setsockopt(3, SOL_SOCKET, SO_REUSEADDR, [1], 4) = 0
+bind(3, {sa_family=AF_INET, sin_port=htons(5002), sin_addr=inet_addr("0.0.0.0")}, 16) = 0
+listen(3, 5)                            = 0
+accept(3, {sa_family=AF_INET, sin_port=htons(59354), sin_addr=inet_addr("127.0.0.1")}, [16]) = 4
+recvfrom(4, "ab\n", 256, 0, NULL, NULL) = 3
+sendto(4, "ab\n", 3, 0, NULL, 0)        = 3
+recvfrom(4, "", 256, 0, NULL, NULL)     = 0
+accept(3, 0x7ffe41cc2dc0, [16])         = ? ERESTARTSYS (To be restarted if SA_RESTART is set)
+--- SIGTERM {si_signo=SIGTERM, si_code=SI_USER, si_pid=875, si_uid=0} ---
++++ killed by SIGTERM +++
