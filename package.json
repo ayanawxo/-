@@ -21,6 +21,7 @@
     "@fontsource/montserrat": "^5.3.0",
     "@fontsource/playfair-display": "^5.3.0",
     "@remotion/cli": "^4.0.548",
+    "@twemoji/svg": "^15.0.0",
     "hyperframes": "^0.10.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
