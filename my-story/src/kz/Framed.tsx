@@ -58,6 +58,11 @@ const CATS: Cat[] = [
   {file: 'ru_flag.jpg', w: 400, h: 267, cx: 835, cy: 395, t0: 0.5, t1: 3.9, rot: 7, card: true},
   {file: 'cat_wet.png', w: 250, h: 288, cx: 150, cy: 1230, t0: 1.9, t1: 4.1, rot: -8},
   {file: 'cat_wave.png', w: 300, h: 355, cx: 905, cy: 1190, t0: 4.0, t1: 7.2, rot: 8},
+  // "привет"
+  {file: 'cat_wave.png', w: 300, h: 355, cx: 905, cy: 1190, t0: 26.0, t1: 28.7, rot: 8},
+  // "жеп қалатынмын": two stickers
+  {file: 'cat_wet.png', w: 250, h: 288, cx: 150, cy: 1230, t0: 66.3, t1: 69.2, rot: -8},
+  {file: 'ru_flag.jpg', w: 400, h: 267, cx: 835, cy: 395, t0: 66.45, t1: 69.3, rot: 7, card: true},
 ];
 
 const Cats: React.FC<{t: number; fps: number}> = ({t, fps}) => (
